@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="home-page">
+    <header>
+      <h1>Welcome to My Website!</h1>
+    </header>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+    <main>
+      <h2>Hi! I'm Nicki</h2>
+      <p>This website is a little bit about me, my interests, and my professional experience.</p>
+      
+      <section>
+        <h2>Say Hello!</h2>
+        <p>Enter your name for a special message.</p>
+        <form onsubmit="showGreeting(); return false;">
+          <label for="visitorName">Your Name:</label>
+          <input type="text" id="visitorName" required>
+          <button type="submit">Say Hello</button>
+        </form>
+        <p id="greeting" aria-live="polite"></p>
+      </section>
+    </main>
+    <footer>
+      <p>This is My Personal Website</p>
+    </footer>
+    <script>
+      function showGreeting() {
+        var name = document.getElementById("visitorName").value;
+        document.getElementById("greeting").textContent = "Hello, " + name + "! Thanks for visiting my website.";
+      }
+    </script>
+  </body>
+</html>
