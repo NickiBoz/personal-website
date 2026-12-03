@@ -190,3 +190,37 @@ button {
     margin: 5px;
   }
 }
+.about-sections {
+  display: flex;
+  gap: 20px;
+}
+.home-page main {
+  max-width: 750px;
+}
+.resume-page main {
+  width: 90%;
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.welcome {
+  animation: fade 2s;
+}
+@media screen and (max-width: 768px) {
+  .about-sections {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .welcome {
+    animation: none;
+  }
+}
+.btn:focus-visible {
+  outline: 3px solid #ffcc00;
+}
